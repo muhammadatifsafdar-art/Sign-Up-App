@@ -1,0 +1,5 @@
+{
+  "name": "Sign Up App",
+  "description": "A comprehensive role-based access control (RBAC) dashboard featuring Supabase authentication, multi-role views, and secure password recovery workflows.",
+  "requestFramePermissions": []
+}
